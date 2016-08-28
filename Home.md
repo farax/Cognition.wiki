@@ -1,5 +1,6 @@
 # Welcome to the Cognition wiki!
 
+This is an attempt to explore the MEAN (Mongo, Express, Angular and NodeJS) stack to create powerful and crisp applications. 
 
 ## Prerequisites
 
