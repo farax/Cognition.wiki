@@ -18,3 +18,4 @@ This is an attempt to explore the MEAN (Mongo, Express, Angular and NodeJS) stac
 
 
 Bootstrap theme (Blocks) has been taken and modified from http://Alvarez.is
+The code base is motivated from Scotch.IO (MEAN stack)!! (for people who want to look that up!) 
